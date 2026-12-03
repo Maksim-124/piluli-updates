@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.2.0/piluli-1.2.0.apk",
+  "sha256": "d804859952ef2b25e74e8c1a8234d78203dcc8eaf286dcc8b25235c818fcbe39",
+  "sizeBytes": 12354544,
+  "notes": "Ручные обновления, лёгкая анимация календаря и диагностика масштаба анимаций."
+}
