@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.0/piluli-1.4.0.apk",
-  "sha256": "f8e471d5b92d569e27673ff13e6312d4f73cba9b04f0c1691453a29903ff75d8",
+  "versionCode": 8,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.1/piluli-1.4.1.apk",
+  "sha256": "67aa63fbf094bceda5bd7308716f0086f0383a95015000097ee99e11b13d905a",
   "sizeBytes": 12811062,
-  "notes": "Новый цветовой пикер, принятые дни в компактном календаре и произвольные напоминания задач. Данные при обновлении сохраняются."
+  "notes": "Исправление: после отметки таблетки снимаются повторные будильники и уведомление. Очищаются старые будильники 1.2.0."
 }
