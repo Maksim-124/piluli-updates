@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.2.0/piluli-1.2.0.apk",
-  "sha256": "70ccf96896c68fab46fd4aa285dab54266b0c2ed871a8b1e3108492a552d0f34",
-  "sizeBytes": 12354992,
-  "notes": "Напоминания переведены на системный alarm-clock, чтобы Honor не откладывал их до разблокировки. Прошлые дни курса считаются принятыми по умолчанию."
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.3.0/piluli-1.3.0.apk",
+  "sha256": "90a8184cc7f5a41bea92e93920c2c71a01bc855648f25da722000c0ed415526f",
+  "sizeBytes": 12778294,
+  "notes": "Несколько курсов, задачи-напоминания, новый календарь, тема Лаванда и редактор тем. Данные при обновлении сохраняются."
 }
