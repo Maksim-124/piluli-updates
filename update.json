@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.3.0/piluli-1.3.0.apk",
-  "sha256": "90a8184cc7f5a41bea92e93920c2c71a01bc855648f25da722000c0ed415526f",
-  "sizeBytes": 12778294,
-  "notes": "Несколько курсов, задачи-напоминания, новый календарь, тема Лаванда и редактор тем. Данные при обновлении сохраняются."
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.0/piluli-1.4.0.apk",
+  "sha256": "f8e471d5b92d569e27673ff13e6312d4f73cba9b04f0c1691453a29903ff75d8",
+  "sizeBytes": 12811062,
+  "notes": "Новый цветовой пикер, принятые дни в компактном календаре и произвольные напоминания задач. Данные при обновлении сохраняются."
 }
