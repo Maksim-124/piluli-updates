@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.2",
-  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.2/piluli-1.4.2.apk",
-  "sha256": "eabf21475aceb86d8acfa90f52714fb695b76c735032594e2b050ccd5b38e1be",
-  "sizeBytes": 12811062,
-  "notes": "Исправление: календарь получил отдельный непрозрачный фон и контрастные цифры."
+  "versionCode": 10,
+  "versionName": "1.4.3",
+  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.3/piluli-1.4.3.apk",
+  "sha256": "de122dda4cc774b7ba3758be798dc3aa07ca9ecd334e453dc03428a7f98dd5e4",
+  "sizeBytes": 12811510,
+  "notes": "Пропуск онбординга без курса, читаемый календарь с фото-фоном, прозрачный статус-бар и непрерывный фон без полосы."
 }
