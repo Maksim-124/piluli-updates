@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.3",
-  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.3/piluli-1.4.3.apk",
-  "sha256": "de122dda4cc774b7ba3758be798dc3aa07ca9ecd334e453dc03428a7f98dd5e4",
+  "versionCode": 11,
+  "versionName": "1.4.4",
+  "apkUrl": "https://github.com/Maksim-124/piluli-updates/releases/download/v1.4.4/piluli-1.4.4.apk",
+  "sha256": "dc65b20de4de417c230ff77a8fd8d89c4e7882db419e5ae955702e28af00d2ac",
   "sizeBytes": 12811510,
-  "notes": "Пропуск онбординга без курса, читаемый календарь с фото-фоном, прозрачный статус-бар и непрерывный фон без полосы."
+  "notes": "Карточка календаря снова наследует прозрачность карточек темы, цифры крупнее и читаются на фото-фоне."
 }
